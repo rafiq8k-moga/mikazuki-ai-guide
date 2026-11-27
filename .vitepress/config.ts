@@ -51,11 +51,17 @@ export default defineConfig({
             items: [
               { text: 'BYOK Intro', link: '/en/byok/' },
               { text: 'Installation', link: '/en/byok/instalasi' },
-              { text: 'Basic Parameters', link: '/en/byok/parameter-dasar' },
+              { text: 'Parameters', link: '/en/byok/parameter-dasar' },
               { text: 'Advanced Parameters', link: '/en/byok/parameter-lanjutan' },
-              { text: 'Advanced Options', link: '/en/byok/advanced-options/' },
               {
-                text: 'Parameter Options',
+                text: 'Advanced Options',
+                collapsed: true,
+                items: [
+                  { text: 'Overview', link: '/en/byok/advanced-options/' },
+                ],
+              },
+              {
+                text: 'Parameter Guides',
                 collapsed: true,
                 items: [
                   { text: 'Max Tokens', link: '/en/byok/options/max-tokens' },
@@ -143,11 +149,17 @@ export default defineConfig({
             items: [
               { text: 'Pengenalan', link: '/byok/' },
               { text: 'Instalasi & Aktivasi', link: '/byok/instalasi' },
-              { text: 'Opsi Parameter Dasar', link: '/byok/parameter-dasar' },
+              { text: 'Opsi Parameter', link: '/byok/parameter-dasar' },
               { text: 'Parameter Lanjutan', link: '/byok/parameter-lanjutan' },
-              { text: 'Opsi Parameter Lanjutan', link: '/byok/advanced-options/' },
               {
-                text: 'Opsi Parameter',
+                text: 'Opsi Parameter Lanjutan',
+                collapsed: true,
+                items: [
+                  { text: 'Overview', link: '/byok/advanced-options/' },
+                ],
+              },
+              {
+                text: 'Panduan Parameter',
                 collapsed: true,
                 items: [
                   { text: 'Max Tokens', link: '/byok/options/max-tokens' },
