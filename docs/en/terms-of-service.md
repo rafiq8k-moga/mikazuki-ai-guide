@@ -37,13 +37,13 @@ Your continued use of the Service after any changes constitutes your acceptance 
 
 By using the Service, you represent and warrant that:
 
-1. You are **at least 16 years of age**.
-2. If you are between the ages of 16 and 18, you have obtained parental or legal guardian consent to use the Service.
+1. You are **at least 13 years of age**.
+2. If you are between the ages of 13 and 18, you have obtained parental or legal guardian consent to use the Service.
 3. You have the legal capacity to enter into a binding agreement.
 4. You are not located in a country that is subject to a government embargo or that has been designated as supporting terrorism.
 5. You are not a person barred from receiving services under applicable laws.
 
-The Service is not intended for children under the age of 16. We do not knowingly collect personal information from children under 16.
+The Service is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13.
 
 ---
 
@@ -295,4 +295,4 @@ If you have any questions, concerns, or requests regarding these Terms, please c
 
 ---
 
-*These Terms of Service were last updated on December 4, 2026.*
+*These Terms of Service were last updated on December 5, 2026.*

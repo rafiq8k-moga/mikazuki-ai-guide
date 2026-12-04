@@ -133,9 +133,9 @@ To exercise any of these rights, contact us at **support@r8kstudio.net**. We wil
 
 ## 8. Children's Privacy
 
-Mikazuki AI is **not intended for users under the age of 16**. We do not knowingly collect personal information from children under 16.
+Mikazuki AI is **not intended for users under the age of 13**. We do not knowingly collect personal information from children under 13.
 
-If we become aware that a user under 16 has created an account, we will delete their data and suspend the account immediately.
+If we become aware that a user under 13 has created an account, we will delete their data and suspend the account immediately.
 
 ---
 
@@ -167,4 +167,4 @@ If you have any questions, concerns, or requests regarding this Privacy Policy, 
 
 ---
 
-*This Privacy Policy was last updated on December 4, 2026.*
+*This Privacy Policy was last updated on December 5, 2026.*
