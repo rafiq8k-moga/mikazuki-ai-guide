@@ -222,6 +222,7 @@ We are not responsible for the content, policies, or practices of third-party se
 Your privacy is important to us. Please refer to our separate **[Privacy Policy](./privacy-policy)** for detailed information about:
 
 - What personal data we collect (email, name, device info)
+- Ban enforcement records (email, IP address, device fingerprint) and how long they are kept
 - How we use and store your data
 - Data retention periods
 - Your rights regarding your data
@@ -267,9 +268,10 @@ Upon termination:
 - Your access to the Service will be revoked
 - We may delete your data in accordance with our Privacy Policy
 - These Terms will survive termination as necessary
+- Ban enforcement records (your email address, IP address, and device fingerprint) may be retained for the duration of the ban to prevent evasion through newly created accounts, in accordance with our Privacy Policy
 
-### 15.4 Appeal
-If your account has been suspended or banned and you believe it was in error, you may appeal by contacting **support@r8kstudio.net**. We will review appeals on a case-by-case basis.
+### 15.4 Ban Notification & Appeal
+If your account is banned, you will receive a notification email containing the reason, the duration of the ban, and a personalized appeal link (valid for 30 days). You may submit **one appeal per ban** through that link, without needing to log in. Appeals are reviewed by our team on a case-by-case basis, and the decision (including the reason, if rejected) will be recorded. Alternatively, you may contact **support@r8kstudio.net**.
 
 ---
 
@@ -293,4 +295,4 @@ If you have any questions, concerns, or requests regarding these Terms, please c
 
 ---
 
-*These Terms of Service were last updated on November 18, 2026.*
+*These Terms of Service were last updated on December 4, 2026.*

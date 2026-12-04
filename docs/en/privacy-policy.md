@@ -21,6 +21,8 @@ We collect only the information necessary to provide and maintain our service.
 ### 2.2 Information Collected Automatically
 
 - **Device information** — device ID, model, brand, OS version, platform (collected only during ban events for enforcing bans).
+- **Device fingerprint cookie** — a first-party cookie (`mzk_df`) that stores a random identifier on your browser. It is not linked to any advertising network and is used solely to enforce account bans (see Section 2.5).
+- **IP address** — recorded at login and during ban enforcement to detect ban evasion.
 - **Activity data** — anonymous usage statistics for internal analytics (e.g., number of active users).
 
 ### 2.3 Information Stored Locally on Your Device (Not Sent to Our Servers)
@@ -42,6 +44,15 @@ When submitting custom characters to our Cloud library:
 - **Character metadata** (name, description, personality, sample dialogs) is stored on our servers for moderation and cataloging.
 - **Images** are automatically sanitized, stripped of all metadata (including camera and GPS tags), and re-encoded to WebP.
 - **IP addresses** are cryptographically hashed with a keyed HMAC before storage to preserve your privacy while detecting abuse. Raw IP addresses are never retained.
+
+### 2.5 Ban Enforcement Records
+
+When an account is banned, we create enforcement records to prevent ban evasion:
+
+- Your **email address**, **IP address**, and **device fingerprint** are stored in a ban registry.
+- These records allow us to block newly created accounts that originate from the same banned email, device, or IP address.
+- Enforcement records tied to temporary bans are automatically deleted **90 days after the ban expires**. Login signals (IP/device history) are retained for a maximum of **365 days**.
+- If you believe a ban was issued in error, you can submit an appeal through the link included in the ban notification email.
 
 ---
 
@@ -85,6 +96,9 @@ All third-party providers have their own privacy policies governing the use of y
 | **Account data** (email, name, password hash) | Until you request account deletion |
 | **Activity logs** | Up to 1 year (aggregated and anonymized after analysis) |
 | **Verification OTPs** | 15 minutes (deleted after use or expiry) |
+| **Ban enforcement records** (email, IP, device fingerprint) | Duration of the ban + 90 days after expiry |
+| **Login signals** (IP / device history) | Up to 365 days |
+| **Ban appeals** | Until a decision is made; the decision record is kept for accountability |
 
 You may request account deletion at any time by contacting **support@r8kstudio.net**. Upon deletion, all account data is permanently removed.
 
@@ -153,4 +167,4 @@ If you have any questions, concerns, or requests regarding this Privacy Policy, 
 
 ---
 
-*This Privacy Policy was last updated on November 18, 2026.*
+*This Privacy Policy was last updated on December 4, 2026.*
