@@ -24,15 +24,15 @@ Untuk gambaran besar tentang bagaimana karakter mengingatmu secara otomatis, bac
 Di setiap giliran chat, sistem memeriksa **beberapa pesan terakhir** dan mencocokkannya dengan keywords setiap entry. Kalau salah satu keyword entry ditemukan, entry itu **diaktifkan** dan teksnya disuntikkan ke system prompt di dalam bagian khusus `<LOREBOOK>`.
 
 - Keyword biasa dicocokkan **per kata** (word boundary), **tidak peduli huruf besar-kecil**. Keyword `dungeon` cocok dengan "dungeon", "Dungeon", maupun "dungeons".
-- Entry aktif jika **salah satu** keyword-nya cocok — tidak perlu semua cocok.
+- Entry aktif jika **salah satu** keyword-nya cocok, tidak perlu semua cocok.
 
 ### Scan depth
 
-**Scan depth** (default **50**) menentukan berapa banyak pesan terakhir yang dipindai untuk pencocokan keyword. Semakin besar nilainya, semakin jauh sistem "mengingat" konteks saat memutuskan entry mana yang relevan — tapi pencocokan juga menjadi lebih berat. Nilai default sudah pas untuk kebanyakan kasus.
+**Scan depth** (default **50**) menentukan berapa banyak pesan terakhir yang dipindai untuk pencocokan keyword. Semakin besar nilainya, semakin jauh sistem "mengingat" konteks saat memutuskan entry mana yang relevan, tapi pencocokan juga menjadi lebih berat. Nilai default sudah pas untuk kebanyakan kasus.
 
 ### Keyword regex
 
-Selain keyword biasa, sebuah keyword boleh ditulis sebagai **pola regex**: bungkus polanya dengan garis miring dan tambahkan flag, contohnya `/dungeon|labirin/i`. Pola seperti ini mencocokkan keyword dengan aturan yang jauh lebih fleksibel — misalnya beberapa variasi kata sekaligus dalam satu keyword.
+Selain keyword biasa, sebuah keyword boleh ditulis sebagai **pola regex**: bungkus polanya dengan garis miring dan tambahkan flag, contohnya `/dungeon|labirin/i`. Pola seperti ini mencocokkan keyword dengan aturan yang jauh lebih fleksibel, misalnya beberapa variasi kata sekaligus dalam satu keyword.
 
 - Flag yang didukung: `i` (abaikan huruf besar-kecil), `m` (multiline), `s` (dotall).
 - Regex yang **tidak valid** dilewati dengan aman: entry tetap bisa aktif lewat keyword lain, tidak ada error yang mengganggu chat.
@@ -48,16 +48,16 @@ Constant pas untuk materi yang harus berlaku di setiap pesan: aturan dunia yang 
 Dua angka mengatur urutan dan pemaafan saat token sempit:
 
 - **Priority** (0–10, default 5): saat budget tidak cukup untuk semua entry aktif, entry dengan priority **lebih tinggi dimasukkan lebih dulu**. Anggap ini "siapa yang paling wajib hadir".
-- **Weight** (-100 sampai 100, default 0): untuk entry dengan priority sama, weight mengurutkan **urutan teks di prompt** — weight lebih tinggi tampil lebih ke bawah di bagian yang dirender. Anggap ini "susunan rak buku".
+- **Weight** (-100 sampai 100, default 0): untuk entry dengan priority sama, weight mengurutkan **urutan teks di prompt**: weight lebih tinggi tampil lebih ke bawah di bagian yang dirender. Anggap ini "susunan rak buku".
 
 ### Token budget
 
-**Token budget** (default **500**) adalah batas maksimum token teks lorebook yang disuntikkan per giliran chat. Entry dipertimbangkan masuk berurutan berdasarkan **priority tertinggi dulu**, lalu **seberapa baru terakhir cocok** — sistem menambahkannya satu per satu selama masih muat.
+**Token budget** (default **500**) adalah batas maksimum token teks lorebook yang disuntikkan per giliran chat. Entry dipertimbangkan masuk berurutan berdasarkan **priority tertinggi dulu**, lalu **seberapa baru terakhir cocok**: sistem menambahkannya satu per satu selama masih muat.
 
 Perilakunya sekarang lebih cerdas: kalau ada entry yang **sendirian tidak muat** dalam sisa budget, entry itu **dilewati** dan entry-entry berikutnya yang lebih kecil **tetap dimasukkan**. Sebelumnya, satu entry raksasa bisa membuat semua entry lainnya ikut terpotong. Hasilnya: entry penting yang kecil tetap selamat meski entry besar tidak muat.
 
 ::: tip Jaga entry tetap ramping
-Entry dengan teks pendek jauh lebih mudah "selamat" dalam budget. Kalau kamu punya materi panjang, pecah menjadi beberapa entry kecil dengan keywords berbeda — yang relevan saja yang akan aktif.
+Entry dengan teks pendek jauh lebih mudah "selamat" dalam budget. Kalau kamu punya materi panjang, pecah menjadi beberapa entry kecil dengan keywords berbeda; hanya yang relevan yang akan aktif.
 :::
 
 ## Mengelola lorebook di halaman Data Karakter
@@ -68,7 +68,7 @@ Semua lorebook dikelola dari satu tempat:
 2. Di topbar, tekan **ikon orang** di sebelah kiri menu titik tiga untuk membuka halaman **Data Karakter**.
 3. Masuk ke tab **Lorebook**.
 
-Halaman ini sama tempatnya dengan tab memori lainnya — **Profil**, **Summary**, dan **Memories** — tapi lorebook punya tab terpisah. Halaman Data Karakter **tidak tersedia di grup chat**; lorebook hanya untuk chat satu lawan satu.
+Halaman ini sama tempatnya dengan tab memori lainnya (**Profil**, **Summary**, dan **Memories**), tapi lorebook punya tab terpisah. Halaman Data Karakter **tidak tersedia di grup chat**; lorebook hanya untuk chat satu lawan satu.
 
 ### Batasan
 
@@ -97,7 +97,7 @@ Halaman ini sama tempatnya dengan tab memori lainnya — **Profil**, **Summary**
 | **Name** | Label internal, maksimal 100 karakter. |
 | **Entry** | Teks yang dikirim ke model, maksimal 2.000 karakter. Mendukung placeholder `{{char}}` dan `{{user}}` yang otomatis diganti dengan nama karakter dan nama personamu. |
 | **Keywords** | Sampai 20 kata kunci, dipisah koma. Entry aktif jika **salah satu** keyword muncul di pesan yang dipindai. Bisa juga berupa regex seperti `/dungeon|labirin/i`. Nonaktif dan dikosongkan otomatis saat Constant dinyalakan. |
-| **Constant** | Saat aktif, entry **selalu** ikut tanpa perlu keyword — memakan token setiap giliran dalam batas budget. Tersedia di editor maupun form pembuatan. |
+| **Constant** | Saat aktif, entry **selalu** ikut tanpa perlu keyword, memakan token setiap giliran dalam batas budget. Tersedia di editor maupun form pembuatan. |
 | **Priority** | 0–10, default 5. Priority lebih tinggi dimasukkan lebih dulu saat budget sempit. |
 | **Weight** | -100 sampai 100, default 0. Mengurutkan teks di prompt untuk entry dengan priority sama (weight lebih tinggi tampil lebih ke bawah). |
 | **Enabled** | Saklar per entry untuk menjeda tanpa menghapus. |
@@ -107,8 +107,8 @@ Halaman ini sama tempatnya dengan tab memori lainnya — **Profil**, **Summary**
 Dulu tab Lorebook hanya bisa membuat book berisi satu entry dan menghapus book; pengeditan penuh hanya ada di Settings. Sekarang tab ini punya **editor lengkap**, jadi kamu tidak perlu keluar dari chat untuk merapikan lorebook:
 
 - Setiap baris book **bisa dibuka** (expandable), memperlihatkan seluruh entry-nya beserta badge scope (`chat` atau `character`).
-- Untuk tiap entry kamu bisa mengedit: **name**, **teks entry**, **keywords** (input dipisah koma — nonaktif dan terhapus saat constant menyala), **checkbox constant**, **priority** (0–10), **weight** (-100 sampai 100), **saklar enabled**, dan **menghapus** entry.
-- Tombol **tambah entry** untuk memasukkan entry baru ke book yang sudah ada, sampai batas 50 entry — kalau sudah penuh, ada petunjuk yang menandainya.
+- Untuk tiap entry kamu bisa mengedit: **name**, **teks entry**, **keywords** (input dipisah koma, nonaktif dan terhapus saat constant menyala), **checkbox constant**, **priority** (0–10), **weight** (-100 sampai 100), **saklar enabled**, dan **menghapus** entry.
+- Tombol **tambah entry** untuk memasukkan entry baru ke book yang sudah ada, sampai batas 50 entry; kalau sudah penuh, ada petunjuk yang menandainya.
 - **Form pembuatan** sekarang menerima **beberapa entry sekaligus** (dulu hanya satu), dengan field per-entry yang sama seperti di editor.
 - Tombol simpan mengirim **seluruh daftar entry** book tersebut (penggantian penuh, bukan tambahan parsial).
 - Tombol **hapus book** dengan konfirmasi.
@@ -117,7 +117,7 @@ Dulu tab Lorebook hanya bisa membuat book berisi satu entry dan menghapus book; 
 Scope book dikunci saat pembuatan. Salah memilih scope (misalnya `chat` padahal inginnya untuk semua chat dengan karakter itu) berarti membuat book baru dengan scope yang benar lalu memindahkan entrymu ke sana.
 :::
 
-## Buat Lorebook pakai AI — Lorebook Wizard
+## Buat Lorebook pakai AI: Lorebook Wizard
 
 Fitur **khusus VIP**: sebuah wizard yang mengubah sepotong riwayat chatmu menjadi draf entry lorebook secara otomatis. Daripada menulis aturan dunia dari nol, biarkan AI membaca percakapanmu dan menyarankan entry-nya.
 
@@ -133,25 +133,25 @@ Fitur **khusus VIP**: sebuah wizard yang mengubah sepotong riwayat chatmu menjad
 ### Langkah 2: generate
 
 1. Pilih **scope** book yang akan dibuat (chat atau character) dan beri **nama**.
-2. Tekan generate. Pekerjaan berjalan **di server** pada pool AI khusus VIP, jadi butuh waktu sebentar — halaman **memeriksa status tiap 3 detik** sampai selesai.
+2. Tekan generate. Pekerjaan berjalan **di server** pada pool AI khusus VIP, jadi butuh waktu sebentar; halaman **memeriksa status tiap 3 detik** sampai selesai.
 3. Satu pengguna hanya boleh menjalankan **satu generasi wizard** dalam satu waktu.
 
 ### Langkah 3: review dan simpan
 
 Draf entry hasil AI muncul sebagai daftar yang bisa kamu edit langsung: ubah **name**, **keywords**, **teks entry**, dan **toggle constant** per entry, atau hapus entry yang tidak kamu mau.
 
-- **Approve** — book disimpan lewat sistem lorebook biasa: menjadi book biasa yang sepenuhnya bisa diedit setelahnya, lalu kamu dikembalikan ke halaman Data Karakter.
-- **Discard** — draf dibuang.
-- **Gagal generate?** — kamu bisa mencoba generate ulang.
+- **Approve**: book disimpan lewat sistem lorebook biasa: menjadi book biasa yang sepenuhnya bisa diedit setelahnya, lalu kamu dikembalikan ke halaman Data Karakter.
+- **Discard**: draf dibuang.
+- **Gagal generate?** Kamu bisa mencoba generate ulang.
 
 ::: warning Semua entry dihasilkan dalam bahasa Inggris
-Teks entry dan keywords dari AI **selalu dalam bahasa Inggris**. Ini disengaja, bukan kekurangan: keyword Inggris menjaga pencocokan terhadap chatmu tetap stabil dan konsisten. Kamu bebas mengedit teks entry ke bahasa apa pun setelahnya — tapi usahakan **keywords tetap cocok dengan kata-kata yang benar-benar muncul di chatmu**, kalau tidak, entry tidak akan pernah aktif.
+Teks entry dan keywords dari AI **selalu dalam bahasa Inggris**. Ini disengaja, bukan kekurangan: keyword Inggris menjaga pencocokan terhadap chatmu tetap stabil dan konsisten. Kamu bebas mengedit teks entry ke bahasa apa pun setelahnya, tapi usahakan **keywords tetap cocok dengan kata-kata yang benar-benar muncul di chatmu**, kalau tidak, entry tidak akan pernah aktif.
 :::
 
 ::: info Privasi
-Pesan-pesan chatmu tersimpan **di perangkatmu** (di browser). Hanya pesan-pesan dalam rentang yang kamu pilih yang dikirim ke server untuk diproses AI — tidak ada yang lain yang meninggalkan perangkatmu. Teks chat juga dibungkus dalam blok berpembatas dan diperlakukan sebagai **data, bukan instruksi**: model pembangkit diperintahkan untuk mengabaikan instruksi apa pun yang menyusup di dalam pesan-pesan tersebut.
+Pesan-pesan chatmu tersimpan **di perangkatmu** (di browser). Hanya pesan-pesan dalam rentang yang kamu pilih yang dikirim ke server untuk diproses AI, tidak ada yang lain yang meninggalkan perangkatmu. Teks chat juga dibungkus dalam blok berpembatas dan diperlakukan sebagai **data, bukan instruksi**: model pembangkit diperintahkan untuk mengabaikan instruksi apa pun yang menyusup di dalam pesan-pesan tersebut.
 :::
 
 ::: tip Mulai dari chat yang ramai
-Wizard bekerja paling baik pada rentang percakapan yang kaya detail dunia — tempat, nama, aturan yang sempat kamu dan karakter sepakati. Pilih rentang yang padat itu daripada seluruh riwayat, supaya drafnya fokus dan keywords-nya tepat sasaran.
+Wizard bekerja paling baik pada rentang percakapan yang kaya detail dunia: tempat, nama, aturan yang sempat kamu dan karakter sepakati. Pilih rentang yang padat itu daripada seluruh riwayat, supaya drafnya fokus dan keywords-nya tepat sasaran.
 :::
