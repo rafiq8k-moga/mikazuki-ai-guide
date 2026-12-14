@@ -59,6 +59,7 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Bond & Calendar', link: '/en/fitur/bond-calendar' },
+              { text: 'Advanced Delete', link: '/en/fitur/advanced-delete' },
             ]
           },
           {
@@ -73,6 +74,14 @@ export default defineConfig({
               { text: 'Ban Appeal', link: '/en/fitur/ban-appeal' },
               { text: 'HaloStory Import', link: '/en/fitur/halostory-import' },
               { text: 'Error Doctor', link: '/en/fitur/error-doctor' },
+            ]
+          },
+          {
+            text: 'Help',
+            collapsed: false,
+            items: [
+              { text: 'FAQ', link: '/en/fitur/faq' },
+              { text: 'Power User Tips', link: '/en/fitur/tips-power-user' },
             ]
           },
           {
@@ -205,6 +214,7 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Bond & Kalender', link: '/fitur/bond-dan-kalender' },
+              { text: 'Hapus Lanjutan', link: '/fitur/hapus-lanjutan' },
             ]
           },
           {
@@ -219,6 +229,14 @@ export default defineConfig({
               { text: 'Banding Ban', link: '/fitur/banding-ban' },
               { text: 'Impor HaloStory', link: '/fitur/impor-halostory' },
               { text: 'Error Doctor', link: '/fitur/error-doctor' },
+            ]
+          },
+          {
+            text: 'Bantuan',
+            collapsed: false,
+            items: [
+              { text: 'FAQ', link: '/fitur/faq' },
+              { text: 'Tips Power User', link: '/fitur/tips-power-user' },
             ]
           },
           {
