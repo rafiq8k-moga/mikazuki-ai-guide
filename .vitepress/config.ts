@@ -167,6 +167,7 @@ export default defineConfig({
             items: [
               { text: 'Privacy Policy', link: '/en/privacy-policy' },
               { text: 'Terms of Service', link: '/en/terms-of-service' },
+              { text: 'SFW Policy', link: '/en/sfw-policy' },
               { text: 'Emotion Images Permission', link: '/en/emotion-images-creator-permission' }
             ]
           }
@@ -322,6 +323,7 @@ export default defineConfig({
             items: [
               { text: 'Kebijakan Privasi', link: '/kebijakan-privasi' },
               { text: 'Syarat dan Ketentuan', link: '/syarat-ketentuan' },
+              { text: 'Kebijakan SFW', link: '/kebijakan-sfw' },
               { text: 'Izin Gambar Emosi', link: '/izin-penggunaan-gambar-emosi' }
             ]
           }
