@@ -42,9 +42,16 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Group Chat', link: '/en/fitur/group-chat' },
+              { text: 'Message Versions', link: '/en/fitur/message-versions' },
+              { text: 'Reasoning Steps', link: '/en/fitur/reasoning-steps' },
+              { text: 'Emotion Images', link: '/en/fitur/emotion-images' },
+              { text: 'Web Search', link: '/en/fitur/web-search' },
+              { text: 'Photo Upload', link: '/en/fitur/photo-upload' },
+              { text: 'Character Import', link: '/en/fitur/character-import' },
               { text: 'Character Data', link: '/en/fitur/character-data' },
               { text: 'Your Characters', link: '/en/fitur/your-characters' },
               { text: 'Lorebook', link: '/en/fitur/lorebook' },
+              { text: 'Memories & Summaries', link: '/en/fitur/memories-summaries' },
             ]
           },
           {
@@ -181,9 +188,16 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Group Chat', link: '/fitur/group-chat' },
+              { text: 'Versi Pesan', link: '/fitur/versi-pesan' },
+              { text: 'Tahap Berpikir', link: '/fitur/tahap-berpikir' },
+              { text: 'Gambar Emosi', link: '/fitur/gambar-emosi' },
+              { text: 'Pencarian Web', link: '/fitur/pencarian-web' },
+              { text: 'Upload Foto', link: '/fitur/upload-foto' },
+              { text: 'Impor Karakter', link: '/fitur/impor-karakter' },
               { text: 'Data Karakter dan Memori', link: '/fitur/data-karakter' },
               { text: 'Karakter Buatanmu', link: '/fitur/karakter-buatanmu' },
               { text: 'Lorebook', link: '/fitur/lorebook' },
+              { text: 'Memori & Ringkasan', link: '/fitur/memori-dan-ringkasan' },
             ]
           },
           {
