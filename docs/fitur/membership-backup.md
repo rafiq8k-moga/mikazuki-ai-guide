@@ -4,27 +4,17 @@ title: VIP & Backup
 
 # VIP & Backup
 
-Mikazuki AI bisa dipakai gratis selamanya, tersedia juga status **VIP** untuk pengalaman yang lebih lengkap plus fitur **Cadangan Cloud** untuk menjaga percakapanmu tetap aman. Halaman ini merangkum isi paket membership, cara menukar kode redeem, cara kerja backup terenkripsi, dan cara memindahkan data chat ke perangkat baru. Semua proses backup bekerja dengan prinsip yang sama: hanya kamu yang bisa membaca isinya.
+Mikazuki AI bisa dipakai gratis selamanya, tersedia juga status **VIP** untuk pengalaman yang lebih lengkap plus fitur **Cadangan Cloud** untuk menjaga percakapanmu tetap aman. Halaman ini membahas cara kerja backup terenkripsi dan cara memindahkan data chat ke perangkat baru. Semua proses backup bekerja dengan prinsip yang sama: hanya kamu yang bisa membaca isinya.
 
-## VIP Membership
+## VIP & Pembayaran
 
-Pengaturan membership ada di halaman **"Keanggotaan"**, yang bisa dibuka dari halaman profil (lihat [Chat Dasar](/fitur/chat-dasar) untuk navigasi aplikasi). Paket **Gratis** berharga **Rp0** dengan dua fitur bawaan: **"Chat tanpa batas"** dan **"Memori chat"**. Paket **VIP** diberi mahkota dan berharga **Rp100.000/bulan** dengan catatan yang tampil apa adanya: *"Ditagih tiap 30 hari. Bukan sekali bayar selamanya."*
-
-Isi paket VIP tertulis di halaman yang sama: **"Semua fitur Gratis, ditambah:"** - **"Respons AI yang sangat natural"**, **"Kirim Foto"**, **"Memori Global"**, dan **"Tanpa Iklan"**. Memori Global sendiri dibahas mendalam di [Memori & Ringkasan](/fitur/memori-dan-ringkasan), karena fitur itulah yang membuat karakter mengingatmu lintas chat. Bila VIP-mu aktif, muncul lencana **"Aktif"** dan catatan **"VIP aktif sampai {date}"** dengan tanggal yang ditulis lengkap sesuai bahasa perangkatmu; tombol **"Pilih"** akan aktif lagi setelah masa berlaku habis.
-
-Menekan **"Pilih"** mengarahkanmu ke gerbang pembayaran di Mikazuki Account Center, karena penagihan dikelola di sana - bukan di aplikasi. Setelah pembayaran selesai kamu dibawa ke halaman **"Pembayaran Berhasil"** dan status VIP akan diaktifkan. Kalau tombol pembayaran menampilkan *"Segera hadir"*, gerbangnya memang belum dibuka - pantau pengumuman resmi saja.
-
-## Kode Redeem
-
-Di bagian bawah halaman Keanggotaan ada kartu **"Punya kode redeem?"** untuk menambah masa aktif VIP lewat kode, dengan petunjuk *"Masukkan kode untuk menambah masa aktif VIP kamu."* Ketik kodenya di kolom berplaceholder `MK-XXXX-XXXX-XXXX`, lalu tekan **"Tukar kode"** dan tunggu status *"Memproses..."* selesai. Aplikasi otomatis mengubah hurufmu jadi kapital dan membuang spasi saat mengetik, jadi menyalin kode dari chat atau screenshot tidak masalah.
-
-Pembacaan kode dilakukan di server, termasuk perbaikan huruf yang tertukar - cukup tulis sekira-kira benar. Batasnya tegas dan tertulis langsung di bawah formulir: *"Satu kode hanya bisa ditukar satu kali per akun."* Bila kode berhasil, pesan sukses tampil di kartu yang sama; bila ditolak, muncul peringatan merah dengan tombol tutup.
+Untuk paket membership, harga, pembayaran, dan cara menukar kode redeem, lihat halaman [VIP & Pembayaran](./vip-pembayaran).
 
 ## Backup & Restore
 
 Backup ada di **Pengaturan → Account** dalam kartu **"Cadangan Cloud"**, dengan penjelasan singkatnya: *"Chat Anda akan dicadangkan dengan aman menggunakan kata sandi. Hanya Anda yang dapat mendekripsinya."* Isi cadangannya luas: seluruh chat dan pesan, Summary, Chat Memories dan memori global, terjemahan chat, wallpaper global maupun per-chat, bahkan catatan chat yang barusan kamu hapus - supaya data yang hilang di perangkat lain tidak "bangkit" lagi saat restore.
 
-Kuncinya satu: **kata sandi cadangan, minimal 12 karakter**. Data dienkripsi di perangkatmu sendiri (turunan PBKDF2 dari sandi → AES-256-GCM, dipadatkan lebih dulu) sebelum dikirim, jadi server hanya menyimpan blob acak tanpa pernah melihat isinya. Konsekuensinya serius dan perlu dipegang: **lupa kata sandi = isi backup tidak bisa dibuka lagi oleh siapa pun, termasuk kami**. Centang *"Ingat kata sandi untuk sesi ini (untuk cadangan otomatis)"* bila mau sandi dipakai kembali hanya sampai sesi browser ini berakhir.
+Kuncinya satu: **kata sandi cadangan, minimal 12 karakter**. Data dienkripsi di perangkatmu sendiri (turunan PBKDF2 dari sandi → AES-256-GCM, dipadatkan lebih dulu) sebelum dikirim; hasilnya diunggah ke cloud secara terpotong-potong (chunked) lalu disatukan kembali di sisi cloud, jadi server hanya menyimpan blob acak tanpa pernah melihat isinya. Konsekuensinya serius dan perlu dipegang: **lupa kata sandi = isi backup tidak bisa dibuka lagi oleh siapa pun, termasuk kami**. Centang *"Ingat kata sandi untuk sesi ini (untuk cadangan otomatis)"* bila mau sandi dipakai kembali hanya sampai sesi browser ini berakhir.
 
 Tekan **"Cadangkan Sekarang"** untuk backup manual; statusnya tampil sebagai *"Cadangan v{version} · {size}"* plus tanggal terakhir. Ada juga **cadangan otomatis**: centang *"Cadangan otomatis setiap 50 penyimpanan"* dan aplikasi akan mengirim backup setiap 50 kali aktivitas penyimpanan chat - fitur ini hanya jalan bila sandi sesi tersedia, kalau tidak ia menunggu backup manual. Bila upload gagal karena koneksi, blob yang sudah tersegel ikut kamu simpan offline dan dikirim ulang otomatis ketika perangkat kembali daring.
 

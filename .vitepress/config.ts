@@ -32,18 +32,40 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Introduction', link: '/en/introduction' },
-              { text: 'Character Data', link: '/en/fitur/character-data' },
               { text: 'Basic Chat', link: '/en/fitur/basic-chat' },
-              { text: 'Memories & Summaries', link: '/en/fitur/memories-summaries' },
-              { text: 'Lorebook', link: '/en/fitur/lorebook' },
-              { text: 'Translation & Appearance', link: '/en/fitur/translation-appearance' },
               { text: 'Persona & System Note', link: '/en/fitur/persona-system-note' },
+              { text: 'Translation & Appearance', link: '/en/fitur/translation-appearance' },
+            ]
+          },
+          {
+            text: 'Advanced Chat',
+            collapsed: false,
+            items: [
               { text: 'Group Chat', link: '/en/fitur/group-chat' },
-              { text: 'Bond & Calendar', link: '/en/fitur/bond-calendar' },
-              { text: 'VIP & Backup', link: '/en/fitur/vip-backup' },
+              { text: 'Character Data', link: '/en/fitur/character-data' },
               { text: 'Your Characters', link: '/en/fitur/your-characters' },
+              { text: 'Lorebook', link: '/en/fitur/lorebook' },
+            ]
+          },
+          {
+            text: 'Bond & Events',
+            collapsed: false,
+            items: [
+              { text: 'Bond & Calendar', link: '/en/fitur/bond-calendar' },
+            ]
+          },
+          {
+            text: 'Account & VIP',
+            collapsed: false,
+            items: [
+              { text: 'VIP & Payment', link: '/en/fitur/vip-payment' },
+              { text: 'VIP & Backup', link: '/en/fitur/vip-backup' },
               { text: 'Settings & Account', link: '/en/fitur/settings-account' },
               { text: 'Safety', link: '/en/fitur/safety' },
+              { text: 'Age Consent', link: '/en/fitur/age-consent' },
+              { text: 'Ban Appeal', link: '/en/fitur/ban-appeal' },
+              { text: 'HaloStory Import', link: '/en/fitur/halostory-import' },
+              { text: 'Error Doctor', link: '/en/fitur/error-doctor' },
             ]
           },
           {
@@ -149,18 +171,40 @@ export default defineConfig({
             collapsed: false,
             items: [
               { text: 'Pengenalan', link: '/pengenalan' },
-              { text: 'Data Karakter dan Memori', link: '/fitur/data-karakter' },
               { text: 'Chat Dasar', link: '/fitur/chat-dasar' },
-              { text: 'Memori & Ringkasan', link: '/fitur/memori-dan-ringkasan' },
-              { text: 'Lorebook', link: '/fitur/lorebook' },
-              { text: 'Terjemahan & Tampilan', link: '/fitur/terjemahan-tampilan' },
               { text: 'Persona & System Note', link: '/fitur/persona-system-note' },
+              { text: 'Terjemahan & Tampilan', link: '/fitur/terjemahan-tampilan' },
+            ]
+          },
+          {
+            text: 'Chat Lanjutan',
+            collapsed: false,
+            items: [
               { text: 'Group Chat', link: '/fitur/group-chat' },
-              { text: 'Bond & Kalender', link: '/fitur/bond-dan-kalender' },
-              { text: 'VIP & Backup', link: '/fitur/membership-backup' },
+              { text: 'Data Karakter dan Memori', link: '/fitur/data-karakter' },
               { text: 'Karakter Buatanmu', link: '/fitur/karakter-buatanmu' },
+              { text: 'Lorebook', link: '/fitur/lorebook' },
+            ]
+          },
+          {
+            text: 'Bond & Event',
+            collapsed: false,
+            items: [
+              { text: 'Bond & Kalender', link: '/fitur/bond-dan-kalender' },
+            ]
+          },
+          {
+            text: 'Akun & VIP',
+            collapsed: false,
+            items: [
+              { text: 'VIP & Pembayaran', link: '/fitur/vip-pembayaran' },
+              { text: 'VIP & Backup', link: '/fitur/membership-backup' },
               { text: 'Pengaturan & Akun', link: '/fitur/pengaturan' },
               { text: 'Keamanan', link: '/fitur/keamanan' },
+              { text: 'Persetujuan Usia', link: '/fitur/persetujuan-usia' },
+              { text: 'Banding Ban', link: '/fitur/banding-ban' },
+              { text: 'Impor HaloStory', link: '/fitur/impor-halostory' },
+              { text: 'Error Doctor', link: '/fitur/error-doctor' },
             ]
           },
           {
