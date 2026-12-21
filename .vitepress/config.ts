@@ -168,6 +168,8 @@ export default defineConfig({
               { text: 'Privacy Policy', link: '/en/privacy-policy' },
               { text: 'Terms of Service', link: '/en/terms-of-service' },
               { text: 'Refund Policy', link: '/en/refund-policy' },
+              { text: 'FAQ', link: '/en/faq' },
+              { text: 'Contact', link: '/en/contact' },
               { text: 'SFW Policy', link: '/en/sfw-policy' },
               { text: 'Emotion Images Permission', link: '/en/emotion-images-creator-permission' }
             ]
@@ -325,6 +327,8 @@ export default defineConfig({
               { text: 'Kebijakan Privasi', link: '/kebijakan-privasi' },
               { text: 'Syarat dan Ketentuan', link: '/syarat-ketentuan' },
               { text: 'Kebijakan Pengembalian Dana', link: '/kebijakan-refund' },
+              { text: 'FAQ', link: '/faq' },
+              { text: 'Kontak', link: '/kontak' },
               { text: 'Kebijakan SFW', link: '/kebijakan-sfw' },
               { text: 'Izin Gambar Emosi', link: '/izin-penggunaan-gambar-emosi' }
             ]
