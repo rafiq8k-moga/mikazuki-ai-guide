@@ -6,7 +6,7 @@ title: Beranda
 hero:
   name: "Mikazuki AI Book"
   text: "Dokumentasi Lengkap & Panduan Pengguna"
-  tagline: Teman Roleplay Digital Anda
+  tagline: Platform Roleplay Digital Anda
   actions:
     - theme: brand
       text: Memulai

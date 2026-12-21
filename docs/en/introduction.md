@@ -2,7 +2,7 @@
 ![Mikazuki AI Hero Banner](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6gbMDkssBPYM3JH5nFf-CfMSVIj4cjcDDqZEei0VMjX2l4aCaiw5Qy0vDPhv1brj4-qYaH0auJ9Vat9xh-Pqpc9p5NTdvfUQyEXL0nBalAhliTQZxwFl9l_rLLPWszP-yH-mnSc7o2-QUx2xCTEznj3-Z49AIP2MbPzyaBWW0MqrbMil9BfSxq0Mr5A/s2752/17876662893dbf.png)
 *Figure 1: Nakagawa Airi, an original character*
 
-> **"A fictional character is no longer just a still image on a screen or a string of dialogue in a visual novel. With context understanding, consistent memory, and a natural way of speaking, they can become a companion that shares your everyday conversations."**  
+> **"A fictional character is no longer just a still image on a screen or a string of dialogue in a visual novel. With context understanding, consistent memory, and a natural way of speaking, they can become a character that shares your everyday conversations."**  
 > — *Developer's Note, Rafiq Azizi (Rafiq8K Studio)*
 
 

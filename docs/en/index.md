@@ -6,7 +6,7 @@ title: Home
 hero:
   name: "Mikazuki AI Book"
   text: "Complete Documentation & User Guide"
-  tagline: Your Digital Roleplay Companion
+  tagline: Your Digital Roleplay Platform
   actions:
     - theme: brand
       text: Getting Started
